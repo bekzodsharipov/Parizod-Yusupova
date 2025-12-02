@@ -14,7 +14,7 @@ async function sendFormData() {
 
   try {
     const response = await fetch(
-      "https://script.google.com/macros/s/AKfycbwT1bBBVJyRncYcu50135nxSRgO170SS1tFLNiw8YCePPA8qOQtQtIyUj53xWz5j_tLqg/exec",
+      "https://script.google.com/macros/s/AKfycbygtgNxir9JIjo1ilFoOnBV4LKs2eM6i_PIUEeZ2--Z6DLYejRX3DiH0wXU0TJUhUzA/exec",
       {
         method: "POST",
         body: formData,
